@@ -1,0 +1,22 @@
+/* Estlização de um site com conteúdo de texto, estilo microsoft */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f3f3;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+h1, h2, h3 {
+    color: #0078d7;
+}
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+a {
+    color: #0078d7;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
